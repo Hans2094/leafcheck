@@ -1,0 +1,6 @@
+streamlit>=1.67
+torch
+torchvision
+timm
+pillow
+numpy
