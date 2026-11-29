@@ -5,8 +5,6 @@ with **attention-guided token pruning**, which cuts the computation per photo by
 accuracy close to the full model. The app compares the pruned model with the full model live and shows which image
 patches the pruned model kept.
 
-This is the CAC project (Phases 1 to 4): [Your Name], [Register No.], [Course / Institution].
-
 ![LeafCheck screenshot](docs/screenshots/diagnosis.png)
 
 ## Problem
