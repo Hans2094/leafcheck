@@ -49,7 +49,7 @@ docs/                       screenshots and reports
    pip install -r requirements.txt
    ```
 2. **Download the model weights.** They are too large for the repository. Download `pruned_vit_plant.pt` and
-   `baseline.pt` from the [Releases page]([link to your release]) and place them next to `streamlit_app.py`.
+   `baseline.pt` from the [Releases page](https://github.com/Hans2094/leafcheck/releases/tag/v1.0) and place them next to `streamlit_app.py`.
    You can also recreate them by running the notebook in `notebooks/`.
 3. **Run the app**
    ```
@@ -58,7 +58,7 @@ docs/                       screenshots and reports
    On Windows you can use `py -m streamlit run streamlit_app.py`. Open `http://localhost:8501`. The first start
    takes 10 to 20 seconds while the models load.
 
-### Opening it on a phone (optional)
+### Opening it on a phone 
 The model keeps running on your computer, and the phone acts as the screen. One way is a temporary HTTPS tunnel with
 [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/):
 ```
@@ -79,7 +79,7 @@ The images in `examples/` come from the PlantVillage test split.
 | leaf_5 | Peach, bacterial spot |
 | leaf_6 | Tomato, Septoria leaf spot |
 
-Only `leaf_2` and `leaf_3` were checked in the interface. [Update if you test the others.]
+Only `leaf_2` and `leaf_3` were checked in the interface. 
 
 ## Limitations
 - Trained on PlantVillage (single leaves on plain backgrounds). Accuracy on cluttered field photos was not measured.
@@ -94,5 +94,4 @@ Only `leaf_2` and `leaf_3` were checked in the interface. [Update if you test th
 - Models: DeiT (Touvron et al., 2021) through the `timm` library. Token pruning follows ideas from EViT
   (Liang et al., 2022).
 
-## License
-[Choose a licence, for example MIT, or remove this section.]
+
